@@ -19,7 +19,7 @@ export function RefundPage() {
             <h2>1. Scope</h2>
             <p>
               This policy applies to service fees paid to {COMPANY.legalName} (dba {COMPANY.dba}) for
-              Indonesia travel-document assistance. It does not cover Indonesian government fees,
+              New Zealand travel-document assistance. It does not cover New Zealand government fees,
               which are charged by authorities and generally cannot be refunded by us.
             </p>
 
@@ -32,8 +32,8 @@ export function RefundPage() {
             <h2>3. When we refund our service fee</h2>
             <ul>
               <li>
-                If you ask to cancel in writing before we have transmitted your filing to Indonesian
-                authorities, we will refund the unused service fee.
+                If you ask to cancel in writing before we have transmitted your application to New
+                Zealand authorities, we will refund the unused service fee.
               </li>
               <li>
                 If a technical or submission problem on our side means your application cannot
@@ -53,7 +53,7 @@ export function RefundPage() {
                 your instruction.
               </li>
               <li>
-                If Indonesian authorities refuse, delay or request more information — outcomes are
+                If New Zealand authorities refuse, delay or request more information — outcomes are
                 outside our control.
               </li>
               <li>If you provided incorrect information or failed to respond within agreed timelines.</li>
@@ -62,7 +62,7 @@ export function RefundPage() {
 
             <h2>5. Government fees</h2>
             <p>
-              Government / Indonesian Customs fees are separate from our service fee. We cannot
+              Government / Immigration New Zealand fees are separate from our service fee. We cannot
               refund fees already paid to government portals. Any government refund must be sought
               from the authority that charged them, subject to their rules.
             </p>

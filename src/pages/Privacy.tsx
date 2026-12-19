@@ -20,7 +20,7 @@ export function PrivacyPage() {
             <p>
               This Privacy Policy explains how <strong>{COMPANY.legalName}</strong> (“we”, “us”), doing
               business as <strong>{COMPANY.dba}</strong>, collects and uses personal information when
-              you use this website and related Indonesia travel-document services.
+              you use this website and related New Zealand travel-document services.
             </p>
             <p>
               Office: {COMPANY.officeAddress}. Registered: {COMPANY.registeredAddress}. Email:{" "}
@@ -48,10 +48,9 @@ export function PrivacyPage() {
 
             <h2>3. How we use information</h2>
             <ul>
-              <li>To respond to enquiries and provide Indonesia Arrival Card / entry assistance.</li>
+              <li>To respond to enquiries and provide NZeTA / visa assistance.</li>
               <li>
-                To review application details under our associated IAA-licensed adviser (
-                {IAA_ADVISER.nameShort}).
+                To review application details under our IAA-licensed adviser ({IAA_ADVISER.nameShort}).
               </li>
               <li>To process payments, send confirmations and provide support.</li>
               <li>To operate, secure and improve the website.</li>
@@ -71,8 +70,8 @@ export function PrivacyPage() {
             <ul>
               <li>Service providers (hosting, email, analytics, payment processors) under contract.</li>
               <li>
-                Indonesian authorities or official portals when needed to submit or support a filing
-                you asked us to handle.
+                New Zealand authorities or official portals when needed to submit or support an
+                application you asked us to handle.
               </li>
               <li>Professional advisers or authorities when legally required.</li>
             </ul>
@@ -80,7 +79,7 @@ export function PrivacyPage() {
 
             <h2>6. International transfers</h2>
             <p>
-              We operate from India and may process information in India, Indonesia and other
+              We operate from India and may process information in India, New Zealand and other
               countries where our providers operate. Where required, we use appropriate safeguards for
               cross-border transfers.
             </p>

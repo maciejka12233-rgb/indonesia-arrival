@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { COMPANY, IAA_ADVISER, LAST_UPDATED, OFFICIAL_ID } from "../company";
+import { COMPANY, IAA_ADVISER, LAST_UPDATED, OFFICIAL_NZ } from "../company";
 
 export function AboutPage() {
   return (
@@ -17,18 +17,18 @@ export function AboutPage() {
       <section className="band">
         <div className="wrap" style={{ maxWidth: 820 }}>
           <p className="section-lede" style={{ maxWidth: "none", fontSize: "1.05rem" }}>
-            {COMPANY.legalName} helps travellers prepare and submit Indonesia Arrival Card and related
-            entry documents without the guesswork. We pair a straightforward online enquiry with clear
-            instructions, careful checks and human support.
+            {COMPANY.legalName} helps travellers prepare and submit New Zealand travel authorisation
+            and visa applications without the guesswork. We pair a straightforward online enquiry with
+            clear instructions, careful checks and human support.
           </p>
           <p className="section-lede" style={{ maxWidth: "none", marginTop: "1rem" }}>
-            That covers the electronic arrival declaration most visitors need, plus guidance when an
-            e-VOA or other entry path may apply — so you know what Indonesia usually expects before you
-            pay.
+            For New Zealand, that covers everything from the NZeTA to visitor, work, student, partner
+            and residence visas — with immigration advice given only by a licensed immigration
+            adviser.
           </p>
           <p className="section-lede" style={{ maxWidth: "none", marginTop: "1rem" }}>
             Accuracy, professionalism and simplicity are the foundations of everything we do — so you
-            can get your filing done properly, without the stress.
+            can get your application done properly, without the stress.
           </p>
 
           <div className="about-points">
@@ -43,23 +43,24 @@ export function AboutPage() {
               <h3>Service fee safeguard</h3>
               <p>
                 If a technical or submission problem means your application can’t proceed, we refund
-                our service fee in line with our <Link to="/refund">refund policy</Link>.
+                our service fee in line with our{" "}
+                <Link to="/refund">refund policy</Link>.
               </p>
             </article>
             <article className="about-point">
-              <h3>Licensed immigration adviser on the team</h3>
+              <h3>Licensed immigration advice</h3>
               <p>
-                The self-employed adviser associated with our business holds a current New Zealand IAA
-                licence ({IAA_ADVISER.nameShort}, licence {IAA_ADVISER.licenceNumber}). Indonesia
-                Arrival Card filings follow Indonesian official rules.
+                Every visa file — visitor, work, student, partner or residence — is handled under a
+                New Zealand licensed immigration adviser ({IAA_ADVISER.nameShort}, licence{" "}
+                {IAA_ADVISER.licenceNumber}), as the Immigration Advisers Licensing Act requires.
               </p>
             </article>
             <article className="about-point">
               <h3>Official option always open</h3>
               <p>
-                We are not Indonesian Customs or Immigration. You can always apply yourself at{" "}
-                <a href={OFFICIAL_ID.url} target="_blank" rel="noopener noreferrer">
-                  {OFFICIAL_ID.host}
+                We are not Immigration New Zealand. You can always apply yourself at{" "}
+                <a href={OFFICIAL_NZ.url} target="_blank" rel="noopener noreferrer">
+                  {OFFICIAL_NZ.host}
                 </a>
                 , paying only government fees when they apply.
               </p>
@@ -77,7 +78,7 @@ export function AboutPage() {
             <article className="about-point">
               <h3>Always current on the rules</h3>
               <p>
-                We track changes published by Indonesian Customs so your submission reflects the
+                We track changes published by Immigration New Zealand so your submission reflects the
                 requirements in force on the day you apply.
               </p>
             </article>

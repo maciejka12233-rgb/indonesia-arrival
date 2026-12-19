@@ -19,7 +19,7 @@ export const COMPANY = {
   websiteAlt: "",
   governingLaw: "India",
   jurisdiction: "Ahmedabad, Gujarat, India",
-  siteName: "Indonesia Arrival",
+  siteName: "Indonesia Arrival — New Zealand",
 } as const;
 
 export const IAA_ADVISER = {
@@ -35,12 +35,12 @@ export const IAA_ADVISER = {
   registerLabel: "Verify IAA licence",
 } as const;
 
-export const OFFICIAL_ID = {
-  host: "ecd.beacukai.go.id",
-  url: "https://ecd.beacukai.go.id/",
-  label: "Indonesian Customs (Bea Cukai)",
+export const OFFICIAL_NZ = {
+  host: "immigration.govt.nz",
+  url: "https://www.immigration.govt.nz/",
+  nzetaUrl: "https://nzeta.immigration.govt.nz/",
 } as const;
 
-export const SERVICE_FEE = 69;
+export const SERVICE_FEE = 99;
 
-export const LAST_UPDATED = "December 18, 2026";
+export const LAST_UPDATED = "December 19, 2026";

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { COMPANY, IAA_ADVISER, OFFICIAL_ID } from "../company";
+import { COMPANY, IAA_ADVISER, OFFICIAL_NZ } from "../company";
 
 export function Footer() {
   return (
@@ -8,13 +8,13 @@ export function Footer() {
         <div>
           <div className="footer-grid-top">
             <div>
-              <h3>Company</h3>
+              <h3>Business (as on IAA register)</h3>
               <p>
                 <strong>{COMPANY.legalName}</strong>
                 <br />
-                Trading as {COMPANY.dba}
-                <br />
                 {COMPANY.officeAddress}
+                <br />
+                Relationship: {IAA_ADVISER.role} · Primary business
               </p>
             </div>
             <div>
@@ -43,15 +43,14 @@ export function Footer() {
             <div>
               <h3>New Zealand IAA licence</h3>
               <p>
-                The self-employed adviser associated with our business holds a current New Zealand
-                IAA licence:
+                The business owner / self-employed adviser holds a current New Zealand IAA licence:
                 <br />
                 <strong>
                   {IAA_ADVISER.name} · Licence {IAA_ADVISER.licenceNumber} · {IAA_ADVISER.role}
                 </strong>
                 <br />
                 <a href={IAA_ADVISER.registerUrl} target="_blank" rel="noopener noreferrer">
-                  Verify on the IAA register
+                  Verify on the IAA register (Contact Details)
                 </a>
               </p>
             </div>
@@ -70,11 +69,12 @@ export function Footer() {
           <p className="footer-note">
             This website (<strong>indonesia-arrival.com</strong>) is owned and operated by{" "}
             <strong>{COMPANY.legalName}</strong>, with business address {COMPANY.officeAddress}.
-            Contact email: {COMPANY.email}. We have no affiliation with, and are not endorsed by or
-            acting for, the Government of Indonesia, Indonesian Customs or Immigration. You can
-            always apply directly at{" "}
-            <a href={OFFICIAL_ID.url} target="_blank" rel="noopener noreferrer">
-              {OFFICIAL_ID.host}
+            Contact email: {COMPANY.email}. Immigration advice is provided under New Zealand IAA
+            licence {IAA_ADVISER.licenceNumber} held by {IAA_ADVISER.name} ({IAA_ADVISER.role}). We
+            have no affiliation with, and are not endorsed by or acting for, the New Zealand
+            Government or Immigration New Zealand. You can always apply directly at{" "}
+            <a href={OFFICIAL_NZ.url} target="_blank" rel="noopener noreferrer">
+              {OFFICIAL_NZ.host}
             </a>
             .
           </p>

@@ -1,6 +1,6 @@
 # Indonesia Arrival — indonesia-arrival.com
 
-Standalone landing for **Indonesia Arrival Card** assistance.
+Standalone landing for **New Zealand NZeTA & visa** assistance.
 
 **Company:** Avenue Overseas, Documents Processing Portal LLC  
 **Brand:** Indonesia Arrival / indonesia-arrival.com  

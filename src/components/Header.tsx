@@ -19,14 +19,14 @@ export function Header() {
 
   return (
     <>
-      <div className="top-notice">Independent travel-document assistance service</div>
+      <div className="top-notice">Independent immigration assistance service</div>
       <header className="topbar">
         <nav className="nav wrap">
           <Link to="/" className="brand" onClick={() => setMenuOpen(false)}>
             <span className="brand-mark">{COMPANY.brandMark}</span>
             <span className="brand-text">
               <strong>{COMPANY.dba}</strong>
-              <small>indonesia-arrival.com</small>
+              <small>Immigration Professionals</small>
             </span>
           </Link>
 

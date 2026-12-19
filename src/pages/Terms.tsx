@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { COMPANY, IAA_ADVISER, LAST_UPDATED, OFFICIAL_ID, SERVICE_FEE } from "../company";
+import { COMPANY, IAA_ADVISER, LAST_UPDATED, OFFICIAL_NZ, SERVICE_FEE } from "../company";
 
 export function TermsPage() {
   return (
@@ -13,8 +13,8 @@ export function TermsPage() {
           </p>
           <p className="legal-notice">
             Important notice: {COMPANY.legalName} is a privately owned application-assistance service
-            with no connection to the Government of Indonesia, Indonesian Customs or Immigration. You
-            can complete an Indonesia Arrival Card yourself through official channels without using our
+            with no connection to the New Zealand Government or Immigration New Zealand. You can apply
+            for an NZeTA or New Zealand visa yourself through official channels without using our
             service or paying our fee.
           </p>
         </div>
@@ -38,27 +38,25 @@ export function TermsPage() {
             <h2>2. What we provide</h2>
             <p>
               We offer an optional, paid assistance service that helps travellers prepare and submit
-              Indonesia Arrival Card filings and related entry-document guidance (including when an
-              e-VOA or other path may apply). Depending on your order, that assistance can include
-              step-by-step guidance, checking and formatting data you provide, submission support, and
-              customer support by email and phone.
+              applications related to New Zealand entry — including NZeTA and selected visa pathways.
+              Depending on your order, that assistance can include step-by-step guidance, checking and
+              formatting data you provide, submission support, and customer support by email and phone.
             </p>
             <p>
-              We do not grant, refuse or influence customs, immigration or entry decisions. Only
-              Indonesian authorities can review filings and decide whether a traveller may enter the
-              country. You are always free to apply yourself at{" "}
-              <a href={OFFICIAL_ID.url} target="_blank" rel="noopener noreferrer">
-                {OFFICIAL_ID.host}
+              We do not grant, refuse or influence NZeTA or visa decisions. Only Immigration New
+              Zealand can review an application and decide whether a traveller may enter the country.
+              You are always free to apply yourself at{" "}
+              <a href={OFFICIAL_NZ.url} target="_blank" rel="noopener noreferrer">
+                {OFFICIAL_NZ.host}
               </a>
-              , paying only government fees when they apply.
+              , paying only government fees and levies.
             </p>
             <p>
-              Where immigration advice is given on matters that fall under New Zealand licensing
-              rules, it is given only by, or under the direct supervision of, a New Zealand licensed
-              immigration adviser registered with the Immigration Advisers Authority (
-              {IAA_ADVISER.name}, licence {IAA_ADVISER.licenceNumber}), as required by the Immigration
-              Advisers Licensing Act 2007. Indonesia Arrival Card filings follow Indonesian official
-              rules.
+              Immigration advice — advice on which New Zealand visa to apply for, your eligibility, or
+              how to present an application — is given only by, or under the direct supervision of, a
+              New Zealand licensed immigration adviser registered with the Immigration Advisers
+              Authority ({IAA_ADVISER.name}, licence {IAA_ADVISER.licenceNumber}), as required by the
+              Immigration Advisers Licensing Act 2007.
             </p>
 
             <h2>3. Your eligibility to use the service</h2>
@@ -77,8 +75,8 @@ export function TermsPage() {
             <h2>4. Your authorisation to us</h2>
             <p>
               By placing an order you give us limited authority to act for you — solely to prepare and
-              submit your Indonesia Arrival Card or related filing, process the personal data you
-              supply, and contact you about progress. We handle your information in line with our{" "}
+              submit your NZeTA or visa application, process the personal data you supply, and contact
+              you about progress. We handle your information in line with our{" "}
               <Link to="/privacy">Privacy Policy</Link> and <Link to="/cookies">Cookie Policy</Link>.
             </p>
 
@@ -87,10 +85,10 @@ export function TermsPage() {
               Once we receive a completed order, our team checks that required fields are filled in and
               consistent with published entry requirements. Most files are handled within one to three
               business days, but turnaround can be affected by volume, the completeness of your
-              information, technical issues and Indonesian authorities’ own processing times.
+              information, technical issues and Immigration New Zealand’s own processing times.
             </p>
             <p>
-              Entry decisions are made only by Indonesian authorities. We cannot speed up their
+              Entry decisions are made only by New Zealand authorities. We cannot speed up their
               review, influence the outcome or guarantee an approval.
             </p>
 
@@ -125,12 +123,11 @@ export function TermsPage() {
 
             <h2>9. Limits on our liability</h2>
             <p>
-              We provide assistance and support only. Whether an Arrival Card or related filing is
-              accepted, and how long that takes, is decided solely by Indonesian authorities. To the
-              fullest extent the law allows, we are not liable for indirect, incidental or
-              consequential loss arising from your use of our service. Our total liability for any
-              claim relating to a paid order is limited to the service fees you paid us for that order
-              (excluding government fees).
+              We provide assistance and support only. Whether an NZeTA or visa is granted, and how long
+              that takes, is decided solely by New Zealand authorities. To the fullest extent the law
+              allows, we are not liable for indirect, incidental or consequential loss arising from
+              your use of our service. Our total liability for any claim relating to a paid order is
+              limited to the service fees you paid us for that order (excluding government fees).
             </p>
 
             <h2>10. No warranties</h2>

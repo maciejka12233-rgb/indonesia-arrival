@@ -6,9 +6,10 @@ import { COMPANY } from "../company";
 type Errors = Partial<Record<"name" | "email" | "pathway" | "consent", string>>;
 
 const pathways = [
-  "Indonesia Arrival Card",
-  "e-VOA / visa guidance",
-  "Family / group filing",
+  "NZeTA",
+  "Visitor visa",
+  "Working holiday",
+  "Student / work / other",
   "Not sure — please advise",
 ] as const;
 
@@ -39,7 +40,7 @@ export function EnquiryForm({ compact = false }: { compact?: boolean }) {
     if (!validate()) return;
     setSending(true);
 
-    const subject = encodeURIComponent(`Indonesia Arrival enquiry — ${pathway}`);
+    const subject = encodeURIComponent(`New Zealand enquiry — ${pathway}`);
     const body = encodeURIComponent(
       [
         `Name: ${name.trim()}`,
